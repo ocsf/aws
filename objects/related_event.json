@@ -1,0 +1,16 @@
+{
+  "caption": "Related Event/Finding",
+  "extends": "related_event",
+  "name": "related_event",
+  "attributes": {
+    "type_id": {
+      "requirement": "recommended",
+      "enum": {
+        "4": {
+          "caption": "ResourceConfiguration",
+          "description": "The related event is a resource configuration record, for example an AWS Config configuration item."
+        }
+      }
+    }
+  }
+}
