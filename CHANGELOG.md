@@ -42,6 +42,15 @@ Thankyou! -->
 ## [Unreleased]
 
 
+## [v1.3.0] - December 21st, 2026
+
+Requires core OCSF 1.10.0 or later. Core 1.8.0 and 1.9.0 do not define `related_event.type_id`.
+
+### Improved
+* #### Objects
+  1. Extended `related_event` with `type_id` value `4` (ResourceConfiguration) so findings can reference related resource configuration records (e.g. AWS Config configuration items). Core OCSF 1.10.0 values `1`-`3` (Activity/Alert/Finding) are defined for OCSF events only.
+
+
 ## [v1.2.0] - October 16th, 2026
 
 ### Added
